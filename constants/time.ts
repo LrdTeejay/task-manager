@@ -1,0 +1,1 @@
+export const delay_time = 500;
